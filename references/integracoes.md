@@ -1,0 +1,7 @@
+# Integrações e controles operacionais
+
+Esta skill contém instruções, não credenciais nem conectores implementados. Descubra ferramentas instaladas e leia seus contratos. Use VOX Turmas, VOX Sites, VOX Traffic OS, Auditor Meta, N8nvma e ferramentas de mídia existentes quando disponíveis e pertinentes. Notion pode manter registros; n8n pode orquestrar fluxos; Uazapi/WhatsApp pode executar comunicação autorizada; checkout é fonte de matrículas quando acessível. Não presuma conexão ou suporte.
+
+Antes de editar n8n, leia preferências e workflow atual, valide alvo, preserve nós e configurações não relacionados, prepare diff e teste seguro. Antes de disparo, validar destinatários, consentimento, opt-out, política do canal e janela aplicável, deduplicação, turma correta, links, exclusão de matriculados quando pertinente e limite autorizado. Priorize API oficial e templates aprovados quando exigidos. Não contornar bloqueios, restrições ou limites. Dry-run é padrão para testes; relatório distingue elegíveis, excluídos, enviados e falhas. Envio real exige autorização de campanha, público, conteúdo e volume. Não publicar nem enviar automaticamente porque criou texto ou arte.
+
+Para qualquer ação externa: verificar conexão, autorização, parâmetros, executar somente o escopo solicitado e confirmar via resposta ou leitura posterior. Se falhar, informar erro e entregar alternativa copiável. Não guardar tokens ou senhas no arquivo de skill. Não sobrescrever histórico sem necessidade; versionar conteúdo oficial e registrar alterações.

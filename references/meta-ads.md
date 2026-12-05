@@ -1,0 +1,7 @@
+# Tráfego pago e auditoria
+
+Estratégia de referência, não regra fixa: Meta Ads, objetivo Engajamento/Conversas WhatsApp quando disponível e adequado; ABO por nichos (corretores, empresários, cursos), teste aberto separado; orçamento inicial histórico de R$15–20/dia por conjunto e remarketing quente R$30/dia, sujeito a orçamento e autorização atual. Não aplicar automaticamente configurações antigas. Verifique objetivos, local, raio, idade, públicos e restrições atuais antes de recomendar mudanças.
+
+Auditoria: delimite conta, campanha, cidade, datas, fuso, moeda e janela de atribuição. Levante gasto, impressões, alcance, frequência, CPM, CTR de link, CPC de link, conversas, custo por conversa, leads qualificados, matrículas e receita. Separe números da plataforma e vendas confirmadas. Compare criativos, públicos, conjuntos e evolução; considere volume, maturação, atribuição e qualidade dos contatos. Não pausar corretores apenas por desempenho inicial. Não extrapolar resultados pequenos. Apresente lado positivo, riscos, diagnóstico e ações priorizadas com justificativa e impacto estimado quando fundamentado.
+
+Fórmulas: CPM=gasto/impressões×1000; CTR=cliques de link/impressões×100; CPC=gasto/cliques de link; frequência=impressões/alcance; CPA=gasto/matrículas atribuídas. Denominador zero: indisponível. Não confundir conversas com vendas. Use VOX Traffic OS ou auditor Meta quando disponíveis. Alterações reais somente com aprovação específica, validar conta e entidades, preservar configurações não solicitadas e conferir resultado após ação.
